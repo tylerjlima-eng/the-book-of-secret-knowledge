@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{CATEGORY_NAME}} Tools - Secret Knowledge Tools</title>
+  <meta name="description" content="Best {{CATEGORY_NAME}} tools for IT professionals. {{TOOL_COUNT}} curated tools with reviews and comparisons.">
+  <link rel="canonical" href="{{BASE_URL}}/{{CATEGORY_SLUG}}.html">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- {{ANALYTICS_SCRIPT}} -->
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="/" class="logo">Secret Knowledge Tools</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/categories.html">Categories</a>
+        <a href="/newsletter.html">Newsletter</a>
+        <a href="/sponsor.html">Sponsor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div style="padding: 40px 0 20px;">
+        <a href="/" style="color: var(--text-muted);">Home</a> &gt;
+        <a href="/categories.html" style="color: var(--text-muted);">Categories</a> &gt;
+        <span>{{CATEGORY_NAME}}</span>
+      </div>
+
+      <h1>{{CATEGORY_NAME}} Tools</h1>
+      <p style="color: var(--text-muted); margin: 8px 0 32px;">{{TOOL_COUNT}} curated tools across {{SUBCATEGORY_COUNT}} subcategories</p>
+
+      {{SPONSOR_BANNER}}
+
+      {{SUBCATEGORY_SECTIONS}}
+    </div>
+
+    <section class="newsletter-cta">
+      <div class="container">
+        <h2>Stay Updated on {{CATEGORY_NAME}}</h2>
+        <p>Get weekly updates on new tools and security news delivered to your inbox.</p>
+        <a href="{{NEWSLETTER_URL}}" class="cta-btn">Subscribe Free</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Built on <a href="https://github.com/trimstray/the-book-of-secret-knowledge">The Book of Secret Knowledge</a> (MIT License)</p>
+      <div class="footer-links">
+        <a href="/categories.html">All Categories</a>
+        <a href="/newsletter.html">Newsletter</a>
+        <a href="/sponsor.html">Sponsor</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

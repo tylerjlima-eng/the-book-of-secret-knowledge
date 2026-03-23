@@ -1,0 +1,91 @@
+{
+  "_comment": "Map tool names to affiliate program info. Replace 'YOUR_AFFILIATE_LINK' with actual links after signing up.",
+  "affiliate_programs": {
+    "NordVPN": {
+      "affiliate_url": "YOUR_AFFILIATE_LINK",
+      "program_signup": "https://nordvpn.com/affiliate/",
+      "commission": "$40-100 per sale",
+      "category": "VPN"
+    },
+    "Bitwarden": {
+      "affiliate_url": "YOUR_AFFILIATE_LINK",
+      "program_signup": "https://bitwarden.com/affiliates/",
+      "commission": "Partnership-based",
+      "category": "Password Manager"
+    },
+    "DigitalOcean": {
+      "affiliate_url": "YOUR_AFFILIATE_LINK",
+      "program_signup": "https://www.digitalocean.com/referral-program",
+      "commission": "$200 per referral",
+      "category": "Cloud Hosting"
+    },
+    "Linode": {
+      "affiliate_url": "YOUR_AFFILIATE_LINK",
+      "program_signup": "https://www.linode.com/referral-program/",
+      "commission": "$100 per referral",
+      "category": "Cloud Hosting"
+    },
+    "Cloudflare": {
+      "affiliate_url": "YOUR_AFFILIATE_LINK",
+      "program_signup": "https://www.cloudflare.com/partners/",
+      "commission": "Varies",
+      "category": "CDN/Security"
+    },
+    "Sublime Text": {
+      "affiliate_url": "YOUR_AFFILIATE_LINK",
+      "program_signup": "https://www.sublimetext.com/",
+      "commission": "License referral",
+      "category": "Text Editor"
+    },
+    "Sucuri": {
+      "affiliate_url": "YOUR_AFFILIATE_LINK",
+      "program_signup": "https://sucuri.net/partners/",
+      "commission": "$50+ per sale",
+      "category": "Website Security"
+    },
+    "GTmetrix": {
+      "affiliate_url": "YOUR_AFFILIATE_LINK",
+      "program_signup": "https://gtmetrix.com/",
+      "commission": "Pro plan referral",
+      "category": "Performance"
+    },
+    "PuTTY": {
+      "affiliate_url": null,
+      "note": "Free/open source - no affiliate program",
+      "category": "SSH Client"
+    },
+    "Nmap": {
+      "affiliate_url": null,
+      "note": "Free/open source - no affiliate program",
+      "category": "Network Scanner"
+    }
+  },
+  "affiliate_networks": {
+    "Impact": {
+      "signup_url": "https://impact.com/",
+      "description": "Aggregate network for SaaS affiliate programs"
+    },
+    "ShareASale": {
+      "signup_url": "https://www.shareasale.com/",
+      "description": "Many security and tech tool programs"
+    },
+    "PartnerStack": {
+      "signup_url": "https://partnerstack.com/",
+      "description": "B2B SaaS affiliate programs"
+    },
+    "CJ Affiliate": {
+      "signup_url": "https://www.cj.com/",
+      "description": "Large affiliate network with tech brands"
+    }
+  },
+  "high_value_categories": [
+    "VPN",
+    "Cloud Hosting",
+    "Password Manager",
+    "Website Security",
+    "CDN/Security",
+    "Monitoring",
+    "Email Security",
+    "Domain Registration"
+  ]
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secret Knowledge Tools - Curated Cybersecurity, DevOps & Sysadmin Resources</title>
+  <meta name="description" content="Discover {{TOTAL_TOOLS}}+ hand-curated cybersecurity, DevOps, and sysadmin tools. Expert reviews, comparisons, and guides for IT professionals.">
+  <meta name="keywords" content="cybersecurity tools, DevOps tools, sysadmin resources, penetration testing, network security, security tools review">
+  <link rel="canonical" href="{{BASE_URL}}/">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Secret Knowledge Tools - {{TOTAL_TOOLS}}+ Curated IT Security & DevOps Resources">
+  <meta property="og:description" content="Hand-curated collection of the best cybersecurity, DevOps, and sysadmin tools with expert reviews.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Analytics placeholder -->
+  <!-- {{ANALYTICS_SCRIPT}} -->
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="/" class="logo">Secret Knowledge Tools</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/categories.html">Categories</a>
+        <a href="/newsletter.html">Newsletter</a>
+        <a href="/sponsor.html">Sponsor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>The Best IT Security &amp; DevOps Tools</h1>
+        <p>{{TOTAL_TOOLS}}+ hand-curated tools reviewed by security professionals. Find the right tool for your stack.</p>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">{{TOTAL_TOOLS}}</div>
+            <div class="stat-label">Tools Reviewed</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">{{TOTAL_CATEGORIES}}</div>
+            <div class="stat-label">Categories</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">Weekly</div>
+            <div class="stat-label">Newsletter</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-cta">
+      <div class="container">
+        <h2>Get the Weekly Security Digest</h2>
+        <p>Join thousands of IT professionals. Curated tools, news, and tips every week.</p>
+        <a href="{{NEWSLETTER_URL}}" class="cta-btn">Subscribe Free</a>
+      </div>
+    </section>
+
+    <section class="categories">
+      <div class="container">
+        <h2>Browse by Category</h2>
+        <div class="category-grid">
+          {{CATEGORY_CARDS}}
+        </div>
+      </div>
+    </section>
+
+    <section class="categories">
+      <div class="container">
+        <h2>Featured Tools</h2>
+        <div class="tools-grid">
+          {{FEATURED_TOOLS}}
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-cta">
+      <div class="container">
+        <h2>Free Cybersecurity Cheatsheets</h2>
+        <p>Download our curated cheatsheets for shell one-liners, pentesting, and DevOps workflows.</p>
+        <a href="{{GUMROAD_URL}}" class="cta-btn">Get Free Cheatsheets</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Built on <a href="https://github.com/trimstray/the-book-of-secret-knowledge">The Book of Secret Knowledge</a> (MIT License)</p>
+      <div class="footer-links">
+        <a href="/categories.html">All Categories</a>
+        <a href="/newsletter.html">Newsletter</a>
+        <a href="/sponsor.html">Sponsor</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TOOL_NAME}} Review - Secret Knowledge Tools</title>
+  <meta name="description" content="{{TOOL_NAME}} - {{TOOL_DESCRIPTION}}. Detailed review, setup guide, and alternatives.">
+  <link rel="canonical" href="{{BASE_URL}}/tools/{{TOOL_SLUG}}.html">
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- {{ANALYTICS_SCRIPT}} -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "{{TOOL_NAME}}",
+    "description": "{{TOOL_DESCRIPTION}}",
+    "url": "{{TOOL_URL}}",
+    "applicationCategory": "{{TOOL_CATEGORY}}"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="/" class="logo">Secret Knowledge Tools</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/categories.html">Categories</a>
+        <a href="/newsletter.html">Newsletter</a>
+        <a href="/sponsor.html">Sponsor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div style="padding: 40px 0 20px;">
+        <a href="/" style="color: var(--text-muted);">Home</a> &gt;
+        <a href="/{{CATEGORY_SLUG}}.html" style="color: var(--text-muted);">{{TOOL_CATEGORY}}</a> &gt;
+        <span>{{TOOL_NAME}}</span>
+      </div>
+
+      <article style="max-width: 800px;">
+        <h1>{{TOOL_NAME}}</h1>
+        <p style="font-size: 1.1rem; color: var(--text-muted); margin: 12px 0 24px;">{{TOOL_DESCRIPTION}}</p>
+
+        <div class="tool-card" style="margin-bottom: 32px;">
+          <div class="tags">
+            <span class="tag">{{TOOL_CATEGORY}}</span>
+            <span class="tag">{{TOOL_SUBCATEGORY}}</span>
+          </div>
+          <div class="btn-row">
+            <a href="{{AFFILIATE_URL}}" class="btn btn-primary" rel="nofollow sponsored">Visit {{TOOL_NAME}}</a>
+            <a href="{{TOOL_URL}}" class="btn btn-secondary" rel="noopener" target="_blank">Official Site</a>
+          </div>
+        </div>
+
+        <h2>What is {{TOOL_NAME}}?</h2>
+        <p style="margin: 12px 0 24px; color: var(--text-muted);">
+          {{TOOL_NAME}} {{TOOL_DESCRIPTION}}. It falls under the <strong>{{TOOL_SUBCATEGORY}}</strong>
+          subcategory of <strong>{{TOOL_CATEGORY}}</strong> tools.
+        </p>
+
+        <h2>Key Features</h2>
+        <ul style="margin: 12px 0 24px; padding-left: 24px; color: var(--text-muted);">
+          <li>{{TOOL_DESCRIPTION}}</li>
+          <li>Recommended by The Book of Secret Knowledge community</li>
+          <li>Category: {{TOOL_CATEGORY}} / {{TOOL_SUBCATEGORY}}</li>
+        </ul>
+
+        {{AFFILIATE_CTA}}
+
+        <h2>Related Tools</h2>
+        <div class="tools-grid">
+          {{RELATED_TOOLS}}
+        </div>
+      </article>
+    </div>
+
+    <section class="newsletter-cta">
+      <div class="container">
+        <h2>Get Tool Recommendations Weekly</h2>
+        <p>Subscribe for curated tool reviews, security news, and DevOps tips.</p>
+        <a href="{{NEWSLETTER_URL}}" class="cta-btn">Subscribe Free</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Built on <a href="https://github.com/trimstray/the-book-of-secret-knowledge">The Book of Secret Knowledge</a> (MIT License)</p>
+      <div class="footer-links">
+        <a href="/categories.html">All Categories</a>
+        <a href="/newsletter.html">Newsletter</a>
+        <a href="/sponsor.html">Sponsor</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Generated output directories
+site/output/
+newsletter/output/
+products/output/
+social/output/
+scripts/tools_data.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

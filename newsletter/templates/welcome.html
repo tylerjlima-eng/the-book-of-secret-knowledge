@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: -apple-system, sans-serif; background: #0d1117; color: #e6edf3; max-width: 600px; margin: 0 auto; padding: 20px; }
+    a { color: #58a6ff; }
+    h1 { font-size: 1.5rem; }
+    .welcome-box { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 24px; margin: 20px 0; }
+    .cta { display: inline-block; background: #58a6ff; color: #fff; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: 600; margin: 8px 4px; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #30363d; font-size: 0.8rem; color: #8b949e; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Secret Knowledge Weekly!</h1>
+
+  <p>Thanks for subscribing. Every week you'll get:</p>
+
+  <div class="welcome-box">
+    <p><strong>What's inside each issue:</strong></p>
+    <ul style="line-height: 2;">
+      <li>Top cybersecurity news curated from 10+ sources</li>
+      <li>Tool of the Week with a detailed review</li>
+      <li>DevOps tips and shell one-liners</li>
+      <li>New tool discoveries from our 900+ tool collection</li>
+    </ul>
+  </div>
+
+  <p>While you wait for the next issue, check out these resources:</p>
+
+  <p>
+    <a href="{{site_url}}" class="cta">Browse All Tools</a>
+    <a href="{{gumroad_url}}" class="cta" style="background: #3fb950;">Free Cheatsheets</a>
+  </p>
+
+  <p style="color: #8b949e; margin-top: 24px;">
+    P.S. If you find this valuable, share it with your team. The more people join, the better our community becomes.
+  </p>
+
+  <div class="footer">
+    <p><a href="{{unsubscribe_url}}">Unsubscribe</a> &middot; <a href="{{site_url}}">Website</a></p>
+  </div>
+</body>
+</html>
